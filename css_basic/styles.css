@@ -1,0 +1,78 @@
+/* Make body a flex container in column direction */
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Full viewport height to allow scrolling inside children */
+  margin: 0; /* Remove default margin */
+}
+
+/* Make main a flex container in row direction */
+main {
+  display: flex;
+  flex-direction: row;
+  flex: auto; /* Let main take automatic height and width */
+  flex-grow: 1; /* Make main expand to fill available space */
+}
+
+/* article takes 2 parts of the flex space */
+article {
+  flex: 2;
+  overflow-y: auto; /* Scroll vertically if content overflows */
+}
+
+/* aside takes 1 part of the flex space */
+aside {
+  flex: 1;
+  overflow-y: auto; /* Scroll vertically if content overflows */
+}
+
+/* Optional: Make header and footer take only needed space */
+header, footer {
+  flex-shrink: 0; /* Prevent them from shrinking */
+  padding: 10px;
+  background-color: #eee; /* For visual distinction */
+}
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+header {
+  background-color: #444;
+  color: white;
+  padding: 1em;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}
+
+article {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 1em;
+}
+
+aside {
+  background-color: #f8f8f8;
+  border-left: 2px solid #ccc;
+  padding: 1em;
+}
+
+.logo {
+  font-size: 2em;   /* Make it bigger */
+  margin-right: 1em;
+  color: #ff6600;
+}
+article h2 {
+  font-size: 1.5em;
+  color: #0066cc;
+}
+
+article p {
+  line-height: 1.6;
+}

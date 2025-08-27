@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Semantic HTML Example for Beginners">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semantic HTML Playground</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+    header, footer {
+      background: #efefef;
+      padding: 10px;
+      border-radius: 8px;
+    }
+    nav a {
+      margin-right: 10px;
+    }
+    figure {
+      margin: 0;
+    }
+    code {
+      background: #eee;
+      padding: 2px 4px;
+      border-radius: 4px;
+    }
+    pre {
+      background: #eee;
+      padding: 10px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Semantic HTML Page</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#quotes">Quotes</a>
+      <a href="#code">Code</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About This Page</h2>
+      <p>This page was created on <time datetime="2025-05-23">May 23, 2025</time>.</p>
+      <p>Never give up on <em>your</em> dreams. Always strive for <strong>excellence</strong>.</p>
+      <p>There’s a certain <i lang="fr">je ne sais quoi</i> when you learn something new.</p>
+
+      <figure>
+        <img src="https://via.placeholder.com/300x200" alt="Placeholder image" />
+        <figcaption>This is a sample figure with a caption.</figcaption>
+      </figure>
+
+      <p>Here are some definitions:</p>
+      <dl>
+        <dt>HTML</dt>
+        <dd><abbr title="HyperText Markup Language">HTML</abbr> is the foundation of the web.</dd>
+        <dt>CSS</dt>
+        <dd><abbr title="Cascading Style Sheets">CSS</abbr> makes things look nice.</dd>
+      </dl>
+
+      <p>Let’s do some math and science:</p>
+      <p>2<sup>3</sup> = 8</p>
+      <p>H<sub>2</sub>O is water, and CO<sub>2</sub> is carbon dioxide.</p>
+
+      <p class="highlight">We tested <b>SuperPhone X</b> and <b>UltraCharge 5000</b>. The <b>UltraCharge 5000</b> was faster.</p>
+      <p><s>Tomorrow's trip is still happening.</s> It is now postponed due to rain.</p>
+    </section>
+
+    <section id="quotes">
+      <h2>Famous Quote</h2>
+      <blockquote cite="https://www.freecodecamp.org/news/learn-to-code-book/">
+        "Can you imagine what it would be like to be a successful developer? To have built software systems that people rely upon?"
+      </blockquote>
+      <p>- Quincy Larson, <cite>How to Learn to Code and Get a Developer Job</cite></p>
+
+      <p>As Quincy once said, <q cite="https://www.freecodecamp.org/news/learn-to-code-book/">Momentum is everything.</q></p>
+    </section>
+
+    <section id="code">
+      <h2>Example Code</h2>
+      <p>Here’s some CSS code:</p>
+      <pre>
+<code>
+body {
+  background-color: lightgray;
+  font-size: 16px;
+}
+</code>
+      </pre>
+
+      <p>You can also write inline code like this: <code>&lt;h1&gt;Title&lt;/h1&gt;</code></p>
+    </section>
+
+    <section id="languages">
+      <h2>Languages and Ruby Text</h2>
+      <p>This is an example of Ruby annotation used in Japanese:</p>
+      <p>
+        <ruby>
+          明日 <rp>(</rp><rt>Ashita</rt><rp>)</rp>
+        </ruby>
+      </p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <address>
+      Reach out at: <a href="mailto:example@example.com">example@example.com</a><br>
+      123 Web Street, Internet City
+    </address>
+    <p>The reservation is for <time datetime="2025-05-23T20:00">8:00 PM</time></p>
+  </footer>
+
+</body>
+</html>
