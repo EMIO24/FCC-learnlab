@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.background{
+  background-image: url(image/Background.jpg);
+  background-blend-mode: darken;
+  height: 100vh;
+  filter: blur(1px);
+}
+
+.net {
+  color: red;
+  padding-left: 8%;
+  font-size: 45px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sign {
+  margin-right: 5%;
+  font-weight: bold;
+  color: white;
+  background-color: red;
+  font-size: 15px;
+  width: 10%;
+  border-radius: 10px;
+  padding: 7px;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+.all-section {
+  text-align: center;
+  color: white;
+  padding-top: 10%;
+}
+
+.move {
+  font-size: 70px;
+}
+
+.shows{
+  font-size: 50px;
+}
+
+.start {
+  font-size: 35px;
+}
+
+.Ready{
+  font-size: 25px;
+}
+
+.but {
+  margin: 20px;
+  width: 30%;
+  padding: 17px;
+  background: transparent;
+  color: white;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.take {
+  color: white;
+  background-color: red;
+  width: 10%;
+  padding: 17px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.but::placeholder {
+  color: white;
+}
+
+.make {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 12px;
+  padding-top: 2%;
+}
+
+/* section-two */
+.section-two {
+  background-color: black;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.movies{
+  display: flex;
+  gap: 20px;
+  overflow: auto;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  
+}
+
+.movie img {
+  width: 200px;
+  height: 250px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.movie img:hover {
+  transform: scale(1.1);
+}
+
+.trend {
+  font-size: 35px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  text-align: center;
+  margin-bottom: 20px;
+  border-left: 10px solid red;
+  border-right: 10px solid red;
+  border-top:  solid red;
+  border-bottom: solid red;
+  border-radius: 20px;
+  padding-top: 2%;
+  padding-left: 10px;
+  justify-content: space-between;
+  padding: 12px;
+}
+.movie-text{
+  font-weight: bold;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 25px;
+}
+.number{
+  font-size: 55px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-top: 25px
+}
+section{
+background-color: black;
+height: 200vh;
+}
+
+.more{
+  padding-top: 6%;
+  padding-left: 2%;
+  font-size: 35px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.first-box, .second-box, .third-box, .fourth-box {
+  background: linear-gradient(180deg, #192247, #1e113e);
+  margin-top: 2%;
+  padding: 40px;
+  border-radius: 20px;
+  color: white;
+  width: 20%;
+  height: 30vh;
+  cursor: pointer;
+
+}
+
+.first-box:hover{
+  transform: scale(1.05);
+}
+
+.first-box:hover{
+  transform: scale(1.05)
+}
+
+.second-box:hover {
+  transform: scale(1.05);
+}
+  
+.third-box:hover{
+  transform: scale(1.05); 
+}
+
+.fourth-box:hover{
+  transform: scale(1.05);
+}
+
+
+.boxes{
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 6%;
+  margin-right: 6%;
+  gap: 20px;
+}
+
+
+.molt{
+
+  font-size: 20px;
+  font-family: 'segoe UI', Tahoma, Geneva, Verdana, Geneva, Tahoma, sans-serif;
+  }
+
+.pic{
+  margin-left: 50%;
+  width: 60%;
+
+}
+.pic-three{
+  margin-left: 50%;
+  width: 60%;
+  margin-top: 25%;
+
+}
+  
+.pic-one{
+  margin-left: 50%;
+  width: 60%;
+  margin-top: 22%;
+}
+ 
+.smell{
+  background-color: black;
+  color: white;
+  height: 100vh;
+ }
